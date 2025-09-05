@@ -104,7 +104,18 @@ The application uses a Retrieval-Augmented Generation (RAG) pipeline to allow na
 - The prompt is passed to a HuggingFace-hosted LLM (e.g., DeepSeek) using `ChatHuggingFace` to generate a contextual answer.
 - Conversation memory is maintained using `ConversationBufferMemory` to support follow-up questions.
 
-    
+## 👤 Author
+
+**Syed Hussain Ahmad**  
+- GitHub: [@SyedHussainAhmad](https://github.com/SyedHussainAhmad)  
+- LinkedIn: [Syed Hussain Ahmad](https://www.linkedin.com/in/syedhussainahmad/)
+
+**Special Thanks**
+- Syed Fassih Shah: [@FassihShah](https://github.com/fassihshah/)
+
+---
+⭐ Star this repository if you found it helpful!
+
 
 
 
